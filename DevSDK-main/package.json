@@ -1,0 +1,36 @@
+{
+  "name": "devsdk-core",
+  "version": "1.0.0",
+  "description": "An open-source AI Agent framework in TypeScript with tools, memory, and guardrails support.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "sdk",
+    "openai",
+    "llm",
+    "typescript"
+  ],
+  "author": "Jahanwee",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.0.0",
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  }
+}

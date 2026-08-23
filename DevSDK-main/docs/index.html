@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>devsdk-core | Lean & Reliable Agent Framework</title>
+  <meta name="description" content="A lean, reliable TypeScript framework for building LLM agents. Built for production." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <nav id="navbar">
+    <a href="index.html" class="logo">devsdk-core</a>
+    <div class="nav-links">
+      <a href="docs.html" class="nav-link">Documentation</a>
+      <a href="https://github.com/JAHANWEE/DevSDK" target="_blank" class="nav-link">GitHub</a>
+      <a href="docs.html" class="nav-link nav-btn">Get Started</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Build AI agents <span>the fun way.</span></h1>
+    <p class="subtitle">
+      A simple, friendly TypeScript toolkit for creating smart bots, giving them tools, and letting them work together seamlessly.
+    </p>
+    
+    <div class="install-block">
+      <span class="cmd">$</span>
+      <span class="pkg">npm install devsdk-core</span>
+      <button class="copy-btn" onclick="copyInstallCmd(this)">Copy</button>
+    </div>
+
+    <div class="hero-code" style="margin-top: 48px; text-align: left; max-width: 600px; width: 100%; transform: rotate(-1deg); transition: transform 0.3s;" onmouseover="this.style.transform='rotate(0deg) scale(1.02)'" onmouseout="this.style.transform='rotate(-1deg)'">
+      <pre style="margin: 0; box-shadow: 0 20px 60px rgba(0,0,0,0.2); border-radius: 24px; padding: 24px; background: var(--bg-surface);"><code>import { Agent } from "devsdk-core";
+
+const agent = new Agent({
+  name: "HelperBot",
+  instructions: "You are a helpful assistant."
+});
+
+await agent.run("Hello world!");</code></pre>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>Multi-Agent Swarms</h3>
+      <p>Seamlessly transfer context between specialized agents. Throw a HandoffError and the Swarm orchestrator handles the rest—with strict loop prevention.</p>
+    </div>
+    <div class="card">
+      <h3>Strict Tool Guardrails</h3>
+      <p>Need a human in the loop? Set <code>requiresApproval: true</code> on any tool, and block execution until explicitly approved.</p>
+    </div>
+    <div class="card">
+      <h3>Reliable by Default</h3>
+      <p>Stop writing boilerplate for timeouts and rate limits. devsdk-core includes built-in exponential backoff and timeout handling for all LLM calls.</p>
+    </div>
+    <div class="card">
+      <h3>Structured Outputs</h3>
+      <p>Define Zod schemas and enforce strict JSON responses natively. We handle the <code>zodResponseFormat</code> conversion under the hood.</p>
+    </div>
+  </section>
+
+  <footer>
+    made with love ❤️ <span>Jaani</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
